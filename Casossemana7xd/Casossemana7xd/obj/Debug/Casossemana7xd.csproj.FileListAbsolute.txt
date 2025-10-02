@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\bin\Debug\Casossemana7xd.exe.config
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\bin\Debug\Casossemana7xd.exe
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\bin\Debug\Casossemana7xd.pdb
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\obj\Debug\Casossemana7xd.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\obj\Debug\Casossemana7xd.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\obj\Debug\Casossemana7xd.exe
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\obj\Debug\Casossemana7xd.pdb
+C:\Users\User\Desktop\Semana7\Casossemana7xd\Casossemana7xd\obj\Debug\Casossemana7xd.exe.config

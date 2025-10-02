@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51865E35-C419-48D6-A825-29F8EA26EC10}|ejemplo5\\ejemplo5.csproj|c:\\users\\user\\desktop\\semana7\\casossemana7xd\\ejemplo5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51865E35-C419-48D6-A825-29F8EA26EC10}|ejemplo5\\ejemplo5.csproj|solutionrelative:ejemplo5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63827BE5-15A6-45F4-98E2-F190770D49FA}|caso03\\caso03.pyproj|C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso03\\caso03.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{63827BE5-15A6-45F4-98E2-F190770D49FA}|caso03\\caso03.pyproj|solutionrelative:caso03\\caso03.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D76CAED3-880B-43F0-9F8B-ACB6A25B4DC8}|Casossemana7xd\\Casossemana7xd.csproj|c:\\users\\user\\desktop\\semana7\\casossemana7xd\\casossemana7xd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D76CAED3-880B-43F0-9F8B-ACB6A25B4DC8}|Casossemana7xd\\Casossemana7xd.csproj|solutionrelative:casossemana7xd\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52075EC3-B186-4E32-8259-204DA8C92344}|Caso2\\Caso2.csproj|c:\\users\\user\\desktop\\semana7\\casossemana7xd\\caso2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52075EC3-B186-4E32-8259-204DA8C92344}|Caso2\\Caso2.csproj|solutionrelative:caso2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6675C4ED-CDD6-4756-8D1A-E12A87918DF5}|Ejemplo3\\Ejemplo3.csproj|c:\\users\\user\\desktop\\semana7\\casossemana7xd\\ejemplo3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6675C4ED-CDD6-4756-8D1A-E12A87918DF5}|Ejemplo3\\Ejemplo3.csproj|solutionrelative:ejemplo3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{56D19333-91FB-48B7-9EA6-BE91297101BF}|ejemplo4\\ejemplo4.csproj|c:\\users\\user\\desktop\\semana7\\casossemana7xd\\ejemplo4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{56D19333-91FB-48B7-9EA6-BE91297101BF}|ejemplo4\\ejemplo4.csproj|solutionrelative:ejemplo4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF0FFDAC-7E57-4410-BB14-8AF38C31F72E}|caso01\\caso01.pyproj|C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso01\\caso01.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{DF0FFDAC-7E57-4410-BB14-8AF38C31F72E}|caso01\\caso01.pyproj|solutionrelative:caso01\\caso01.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190A06DC-9697-4A0D-BE4E-77039A22E286}|caso02\\caso02.pyproj|C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso02\\caso02.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{190A06DC-9697-4A0D-BE4E-77039A22E286}|caso02\\caso02.pyproj|solutionrelative:caso02\\caso02.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\ejemplo5\\Program.cs",
+              "RelativeDocumentMoniker": "ejemplo5\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\ejemplo5\\Program.cs",
+              "RelativeToolTip": "ejemplo5\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:20:32.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "caso03.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso03\\caso03.py",
+              "RelativeDocumentMoniker": "caso03\\caso03.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso03\\caso03.py",
+              "RelativeToolTip": "caso03\\caso03.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-02T15:04:14.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "caso02.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso02\\caso02.py",
+              "RelativeDocumentMoniker": "caso02\\caso02.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso02\\caso02.py",
+              "RelativeToolTip": "caso02\\caso02.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-02T14:52:45.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "caso01.py",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso01\\caso01.py",
+              "RelativeDocumentMoniker": "caso01\\caso01.py",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\caso01\\caso01.py",
+              "RelativeToolTip": "caso01\\caso01.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-10-02T14:25:43.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\ejemplo4\\Program.cs",
+              "RelativeDocumentMoniker": "ejemplo4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\ejemplo4\\Program.cs",
+              "RelativeToolTip": "ejemplo4\\Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwBoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:35:26.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Ejemplo3\\Program.cs",
+              "RelativeDocumentMoniker": "Ejemplo3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Ejemplo3\\Program.cs",
+              "RelativeToolTip": "Ejemplo3\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:24:44.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Caso2\\Program.cs",
+              "RelativeDocumentMoniker": "Caso2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Caso2\\Program.cs",
+              "RelativeToolTip": "Caso2\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T13:13:55.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Casossemana7xd\\Program.cs",
+              "RelativeDocumentMoniker": "Casossemana7xd\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Semana7\\Casossemana7xd\\Casossemana7xd\\Program.cs",
+              "RelativeToolTip": "Casossemana7xd\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA4wBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T12:57:45.153Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

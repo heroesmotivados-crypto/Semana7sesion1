@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\bin\Debug\ejemplo4.exe.config
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\bin\Debug\ejemplo4.exe
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\bin\Debug\ejemplo4.pdb
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\obj\Debug\ejemplo4.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\obj\Debug\ejemplo4.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\obj\Debug\ejemplo4.exe
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\obj\Debug\ejemplo4.pdb
+C:\Users\User\Desktop\Semana7\Casossemana7xd\ejemplo4\obj\Debug\ejemplo4.exe.config
